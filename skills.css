@@ -253,7 +253,24 @@ body {
 .skill-card:hover::before {
     left: 150%;
 }
+.icon-box.spring {
+    color: #6DB33F;
+    font-size: 35px;
+}
 
+.icon-box.rest-api {
+    color: #2563EB;
+    font-size: 35px;
+}
+.icon-box.postman {
+    color: #FF6C37;
+    font-size: 35px;
+}
+
+.icon-box.intellij {
+    color: #FE315D;
+    font-size: 35px;
+}
 .skill-card:hover {
     transform: translateY(-8px) scale(1.02);
     border-color: #0b68da;
